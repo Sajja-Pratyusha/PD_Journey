@@ -1,0 +1,6 @@
+gatelevel netlist
+library
+lef file
+sdc file
+mmmc file
+technology file (.tf)
